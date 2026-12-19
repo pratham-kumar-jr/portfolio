@@ -17,9 +17,9 @@ const About = () => {
     "Serverless Framework",
     "OpenSearch / Grafana",
     "AdonisJS",
-    "React",
     "MongoDB",
   ];
+  const alsoWorkedWith = ["React", "React Native", "Next.js", "MobX", "gRPC"];
 
   return (
     <section id="about" className="py-24 px-6">
@@ -90,6 +90,10 @@ const About = () => {
                   </li>
                 ))}
               </ul>
+              <p className="font-mono text-sm mt-4">
+                <span className="text-slate-light">Also worked with:</span>{" "}
+                {alsoWorkedWith.join(", ")}
+              </p>
             </div>
           </div>
 
