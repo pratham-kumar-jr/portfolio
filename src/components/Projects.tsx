@@ -66,7 +66,6 @@ const Projects = () => {
       tags: ["WebSockets", "React", "Node.js"],
       links: {
         github: "https://github.com/pratham-kumar-jr/skribl",
-        external: "https://skribble-app.netlify.app/",
       },
       sideProject: true,
     },
