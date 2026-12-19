@@ -9,7 +9,7 @@ const Hero = () => {
     >
       <div className="container mx-auto animate-fade-in">
         <h1 className="font-mono text-accent mb-5 text-base md:text-lg">
-          Hi, my name is
+          Senior Backend Engineer · Payments &amp; Distributed Systems
         </h1>
         <h2 className="text-4xl md:text-6xl lg:text-7xl font-bold text-slate-light mb-4 leading-tight">
           Pratham Kumar.

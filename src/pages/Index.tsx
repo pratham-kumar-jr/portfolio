@@ -11,7 +11,7 @@ import Email from "@/components/Email";
 
 const Index = () => {
   useEffect(() => {
-    document.title = "Pratham Kumar | Software Engineer";
+    document.title = "Pratham Kumar | Senior Backend Engineer";
     
     // Add smooth scrolling for anchor links
     const handleAnchorClick = (e: MouseEvent) => {
@@ -37,7 +37,6 @@ const Index = () => {
 
   return (
     <div className="bg-background min-h-screen">
-      <div className="fixed inset-0 bg-[url('/bg-grid.svg')] bg-repeat opacity-5 pointer-events-none" />
       <div className="fixed inset-0 bg-gradient-to-b from-background via-background to-background/90 pointer-events-none" />
       <Navbar />
       <main className="relative z-10 pt-0">

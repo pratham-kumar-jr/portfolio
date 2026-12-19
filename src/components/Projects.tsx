@@ -76,7 +76,7 @@ const Projects = () => {
     <section id="work" className="py-24 px-6">
       <div className="container mx-auto">
         <h2 className="section-heading numbered-heading mb-16">
-          Some Things I've Built
+          Selected Work
         </h2>
 
         {/* Legend */}

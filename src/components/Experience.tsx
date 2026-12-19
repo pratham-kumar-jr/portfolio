@@ -66,11 +66,11 @@ const Experience = () => {
         <div className="flex items-center gap-2 mb-6">
           <Briefcase className="text-accent" />
           <p className="text-slate-light italic">
-            Specialized in{" "}
+            Building{" "}
             <span className="text-accent font-medium">
-              property management software
+              property-management SaaS
             </span>{" "}
-            similar to Airbnb, VRBO and MBP
+            integrated with Airbnb, VRBO, MyBookingPal, Stripe and Ascent
           </p>
         </div>
 
