@@ -16,22 +16,20 @@ const Hero = () => {
         </h2>
         <h3 className="text-3xl md:text-5xl lg:text-6xl font-bold text-slate mb-6 leading-tight">
           I build{" "}
-          <span className="gradient-text">scalable distributed systems</span>.
+          <span className="gradient-text">payments and distributed systems</span>.
         </h3>
         <p className="max-w-xl text-slate text-lg mb-12 leading-relaxed">
-          Backend & Distributed Systems Engineer with 4.5 years of experience
-          designing scalable pipelines, cloud-native architectures, rule
-          engines, performance-optimized systems, and multi-node real-time
-          communication layers. Reduced ingestion processing from 7 days → 3
-          hours, improved API performance by 2–3× , built systems serving 1M+
-          operations/month, and contributed to RAG-based AI flows. Strong in{" "}
+          Senior backend engineer with 5.5 years building payments, distributed
+          event pipelines and financially-critical APIs on multi-tenant SaaS. I
+          own payments across Stripe and Ascent with zero duplicate charges, cut
+          tenant onboarding from 7 days to ~3 hours, and took a client&apos;s
+          partner data from 175 days stale to real time. Strong in{" "}
           <span className="text-accent">TypeScript</span>,{" "}
           <span className="text-accent">Node.js</span>,{" "}
           <span className="text-accent">AWS</span>,{" "}
-          <span className="text-accent">Serverless</span>,{" "}
           <span className="text-accent">PostgreSQL</span>,{" "}
-          <span className="text-accent">Performance tuning</span> and,{" "}
-          <span className="text-accent">System design</span>.
+          <span className="text-accent">Stripe</span> and{" "}
+          <span className="text-accent">system design</span>.
         </p>
         <a
           href="#work"

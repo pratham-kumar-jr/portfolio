@@ -4,6 +4,7 @@ import { Briefcase, Star } from "lucide-react";
 
 type JobType = {
   company: string;
+  tab: string;
   title: string;
   date: string;
   points: string[];
@@ -15,33 +16,42 @@ const Experience = () => {
 
   const jobs: JobType[] = [
     {
-      company: "Devslane",
-      title: "Backend / Software Engineer II (Distributed Systems)",
-      date: "August 2021 - Present",
+      company: "DevsLane",
+      tab: "Senior SE",
+      title: "Senior Software Engineer",
+      date: "May 2024 - Present",
       highlight: true,
       points: [
-        "Architected a distributed ingestion pipeline using Redis Streams (consumer groups, partitioning, horizontal scaling) resulting in 56× improvement (7 days → 3 hours).",
-        "Designed multi-tenant AWS infrastructure (Lambda, API Gateway, S3, OpenSearch) handling 1M+ operations/month with high reliability.",
-        "Built a rule-based computation engine supporting custom formulas, chained dependencies, and conditional logic.",
-        "Implemented a multi-node websocket distribution layer using Redis Streams + Pub/Sub.",
-        "Built observability and metrics pipelines using OpenSearch/Grafana.",
-        "Enhanced API performance by 2–3× through K6 load testing, SQL query optimization, caching, and logical restructuring.",
-        "Improved engineering efficiency with CI/CD upgrades, deployment automation, and dev environment standardization.",
-        "Contributed to a RAG-based AI system, building retrieval pipelines, embeddings, and grounded response flows.",
-        "Delivered end-to-end technical specifications, integration flows, and solution designs.",
-        "Mentored interns, coordinated tasks, participated in architecture discussions, and ran client-facing requirement",
-        "Contributed as one of the early backend engineers, owning critical modules and production systems from the start.",
+        "Own payments across Stripe and Ascent through one gateway abstraction – idempotent transaction APIs, PaymentIntent state machines, signed webhooks and immutable audit trails – with zero duplicate charges.",
+        "Built deposit-now, balance-later split payments: manual-capture PaymentIntents, off-session card save, Stripe Invoicing with Smart Retries and 3DS re-engagement.",
+        "Led a Redshift data-sharing re-architecture for a large US EV charging client – found ~1 billion missing rows, proved the fix with an 86-test POC and took partner data from 175 days stale to real time.",
+        "Leading phase 1 of trust accounting: versioned, admin-configured payout plans where every booking keeps its plan version.",
+        "Building an AI reporting assistant (POC) that answers only through fixed read-only tools, with data scope taken from the verified login token; 156 tests plus prompt-injection evals.",
+        "Re-architected ingestion into a horizontally scalable Redis Streams system – tenant onboarding from 7 days to ~3 hours (56× faster).",
+        "Built observability (S3, Grafana/OpenSearch, alerting) that cut incident debug time from ~6 hours to 10–15 minutes.",
+        "Lead a team of 2–3 engineers and act as on-call lead for hard incidents.",
       ],
     },
     {
-      company: "Lesgo",
-      title: "Founder & Tech Lead",
-      date: "Jan 2024 - Dec 2024",
+      company: "DevsLane",
+      tab: "SE",
+      title: "Software Engineer",
+      date: "May 2023 - May 2024",
       points: [
-        "Founded and led development of a loyalty SaaS platform used by 25+ restaurants and 1,000+ users.",
-        "Built backend with TypeScript, AdonisJS, and AWS (Lambda, S3, API Gateway) with 99.8% uptime.",
-        "Optimized infra and cut AWS costs by 25% via Serverless framework.",
-        "Participated in VC pitch meetings and led hiring and onboarding of developers.",
+        "Made critical APIs 2–3× faster at P95/P99 through flamegraph profiling, PostgreSQL query-plan tuning, indexing and tiered caching.",
+        "Shipped RAG search over property and reservation data with retrieval pipelines and embeddings.",
+        "Built a cross-service health checker that verifies booking state across payment, inventory and ledger.",
+        "Built a chunked-streaming financial reports pipeline (payouts, income, reconciliation) with idempotent async jobs.",
+      ],
+    },
+    {
+      company: "DevsLane",
+      tab: "Intern",
+      title: "Software Engineer Intern",
+      date: "May 2021 - May 2023",
+      points: [
+        "Designed REST API contracts across booking, inventory and guest-management modules with OpenAPI documentation.",
+        "Built API connectors for Airbnb, VRBO and MyBookingPal – auth, webhook handling, retries with backoff and error normalization.",
       ],
     },
   ];
@@ -82,7 +92,7 @@ const Experience = () => {
                   {job.highlight && (
                     <Star className="w-3 h-3 text-accent opacity-75" />
                   )}
-                  {job.company}
+                  {job.tab}
                 </button>
               ))}
             </div>

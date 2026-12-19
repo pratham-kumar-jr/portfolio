@@ -17,46 +17,32 @@ type ProjectType = {
 const Projects = () => {
   const featuredProjects: ProjectType[] = [
     {
-      title: "Vacation Rental Management System",
+      title: "FeatherPMS – Payments & Integrations",
       description:
-        "Architected a vacation rental property management system with multi-channel integrations (Airbnb, Vrbo, BookingPal), inventory sync, pricing automation, and tenant access. Built multi-tenant AWS infrastructure supporting 1M+ monthly transactions with 99.9% uptime.",
-      tags: [
-        "React",
-        "AWS",
-        "Elasticsearch",
-        "Redis",
-        "Adonisjs",
-        "Redux",
-        "Redis",
-        "Lambda",
-        "Dynamo DB",
-        "Gen AI",
-        "Distributed System",
-        "Multi Tenet System",
-        "PostgresSql",
-        "Lambda",
-        "AWS Infra",
-      ],
-      links: {},
+        "Multi-tenant property-management SaaS integrated with Airbnb, VRBO, MyBookingPal, Stripe and Ascent. I own payments (idempotent APIs, signed webhooks, audit trails, split payments), the Redis Streams ingestion pipeline and production reliability.",
+      tags: ["TypeScript", "Node.js", "PostgreSQL", "Stripe", "Redis Streams", "AWS", "Terraform"],
+      links: {
+        external: "https://featherpms.com/about",
+      },
       sideProject: false,
     },
     {
-      title: "Lesgo (SaaS Platform)",
+      title: "DBQuest",
       description:
-        "Founded and led development of a loyalty SaaS platform used by 25+ restaurants and 1,000+ users. Built backend with TypeScript, AdonisJS, and AWS with 99.8% uptime. Optimized infrastructure and cut AWS costs by 25%.",
-      tags: ["TypeScript", "AdonisJS", "AWS", "Lambda", "iOS", "Android"],
+        "MongoDB practice platform with 110 exercises across 12 topics and 25+ minute average sessions. The grader runs the user's query and a reference solution on the same in-memory dataset and deep-compares the output, so any correct query passes.",
+      tags: ["JavaScript", "MongoDB", "Testing"],
       links: {
-        external: "https://lesgo.in",
+        external: "https://dbquest.in",
       },
       sideProject: true,
     },
     {
-      title: "Skribble Game (Open Source)",
+      title: "Check My URL",
       description:
-        "Created real-time multiplayer drawing game using WebSocket, Express, and React. Implemented CI/CD using GitHub Actions to streamline deployment.",
-      tags: ["WebSocket", "React", "Express", "GitHub Actions"],
+        "Passive security check that matches fingerprinted server software against NVD, OSV.dev and Wordfence advisories and explains fixes in plain English. Every check returns pass, fail or unknown with evidence.",
+      tags: ["Security", "Web"],
       links: {
-        github: "https://github.com/pratham-kumar-jr/skribl",
+        external: "https://checkmyurl.in",
       },
       sideProject: true,
     },
@@ -64,32 +50,23 @@ const Projects = () => {
 
   const otherProjects: ProjectType[] = [
     {
-      title: "Instable 2020",
+      title: "Payment Saga Orchestrator",
       description:
-        "A 2D platformer game themed around the Corona-Pandemic. Published on the PlayStore and developed using Unity game engine.",
-      tags: ["Unity", "C#", "Game Development", "Android"],
+        "Design and first services of an orchestrated saga over Kafka – compensation, idempotency and failure handling written up as ADRs. In progress.",
+      tags: ["TypeScript", "Kafka", "Event-driven"],
       links: {
-        external: "https://youtu.be/nV33rBz83YI?si=8ODEPgDS2HtHlFLE",
+        github: "https://github.com/pratham-kumar-jr/payment-saga-orchestrator",
       },
       sideProject: true,
     },
     {
       title: "Skribble Game",
       description:
-        "A multiplayer drawing and guessing game built with web sockets. Players take turns drawing while others guess what's being drawn. Implemented with a clean, modular architecture.",
+        "A multiplayer drawing and guessing game built with WebSockets. Players take turns drawing while others guess.",
       tags: ["WebSockets", "React", "Node.js"],
       links: {
         github: "https://github.com/pratham-kumar-jr/skribl",
         external: "https://skribble-app.netlify.app/",
-      },
-      sideProject: true,
-    },
-    {
-      title: "Collection of Unity Games",
-      description: "Built some causal games based on Unity",
-      tags: ["Unity", "C#"],
-      links: {
-        github: "https://github.com/pratham-kumar-jr/Unity",
       },
       sideProject: true,
     },

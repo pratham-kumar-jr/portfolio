@@ -129,7 +129,7 @@ const Navbar = () => {
               <Github size={22} />
             </a>
             <a
-              href="https://linkedin.com/in/pratham-kumar"
+              href="https://www.linkedin.com/in/pratham-kumar-jr/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate hover:text-accent transition-colors"

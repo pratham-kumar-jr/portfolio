@@ -4,33 +4,21 @@ import { Building, Code } from "lucide-react";
 const About = () => {
   const skills = [
     "TypeScript",
-    "JavaScript",
     "Node.js",
     "PostgreSQL",
-    "C++",
-    "Java",
+    "AWS (Lambda, ECS, EventBridge, Redshift)",
+    "DynamoDB",
+    "Redis Streams",
+    "BullMQ",
+    "Kafka",
+    "Stripe",
+    "Terraform",
+    "Docker",
+    "Serverless Framework",
+    "OpenSearch / Grafana",
     "AdonisJS",
     "React",
-    "Redux",
-    "Redux-Saga",
-    "MobX",
-    "BullMQ",
-    "Tailwind CSS",
-    "Next.js",
-    "React Native",
-    "Spring Boot",
-    "AWS Infrastructure",
-    "Serverless Framework",
-    "GitHub Actions",
-    "Lambda",
-    "OpenSearch",
-    "Redis",
-    "Redis Streams",
-    "Stripe",
-    "Unity",
-    "Kafka",
-    "K6",
-    "gRPC",
+    "MongoDB",
   ];
 
   return (
@@ -44,49 +32,45 @@ const About = () => {
               <div className="flex items-center gap-2 mb-4">
                 <Building className="text-accent h-5 w-5" />
                 <h3 className="text-slate-light font-mono text-lg">
-                  Software Engineer
+                  Senior Software Engineer
                 </h3>
               </div>
 
               <p>
-                Hello! I'm Pratham, a backend & Distributed Systems Engineer
-                with 4.5 years of experience designing scalable pipelines,
-                cloud-native architectures, rule engines, performance-optimized
-                systems, and multi-node real-time communication layers
+                Hello! I&apos;m Pratham, a senior backend engineer with 5.5
+                years of experience building payments, distributed event
+                pipelines and financially-critical APIs on multi-tenant SaaS,
+                owning systems end to end.
               </p>
-
               <p>
-                I've delivered SaaS platforms in production environments and
-                collaborated with remote teams to launch features that reduced
-                processing time by 90% and onboarding costs by 30%. My expertise
-                includes developer tooling, event-driven architecture, and
-                system design.
-              </p>
-
-              <p>
-                Currently, I work at{" "}
+                At{" "}
                 <a
                   href="https://devslane.com"
                   className="text-primary hover:underline"
                 >
-                  Devslane
+                  DevsLane
                 </a>{" "}
-                where I architect vacation rental property management systems
-                with multi-channel integrations, supporting 1M+ monthly
-                transactions with 99.9% uptime.
-              </p>
-
-              <p>
-                I also founded
+                I work on{" "}
                 <a
-                  href="https://lesgo.in"
+                  href="https://featherpms.com/about"
                   className="text-primary hover:underline"
                 >
-                  Lesgo
+                  FeatherPMS
                 </a>
-                , a loyalty SaaS platform used by 25+ restaurants and 1,000+
-                users, where I built the backend with 99.8% uptime and optimized
-                infrastructure to cut AWS costs by 25%.
+                , a property-management platform integrated with Airbnb, VRBO,
+                MyBookingPal, Stripe and Ascent. I own payments (idempotent
+                transaction APIs, signed webhooks, immutable audit trails, zero
+                duplicate charges), rebuilt our ingestion pipeline on Redis
+                Streams (onboarding 7 days → ~3 hours) and built observability
+                that cut incident debugging by ~95%. I lead a team of 2–3
+                engineers.
+              </p>
+              <p>
+                I also led a Redshift data-sharing re-architecture for a large
+                US EV charging company, taking partner data from 175 days stale
+                to real time at lower cost, and I&apos;m building an AI
+                reporting assistant that can only answer through read-only
+                tools.
               </p>
 
               <div className="flex items-center gap-2 mt-8 mb-4">

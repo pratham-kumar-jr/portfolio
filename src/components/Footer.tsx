@@ -1,6 +1,6 @@
 
 import React from "react";
-import { Github, Linkedin, Youtube, Mail } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 const Footer = () => {
   const socialLinks = [
@@ -12,12 +12,7 @@ const Footer = () => {
     {
       name: "LinkedIn",
       icon: <Linkedin size={18} />,
-      url: "https://linkedin.com/in/pratham-kumar",
-    },
-    {
-      name: "YouTube",
-      icon: <Youtube size={18} />,
-      url: "https://youtube.com/pratham_kumar",
+      url: "https://www.linkedin.com/in/pratham-kumar-jr/",
     },
     {
       name: "Email",
