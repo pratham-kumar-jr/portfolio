@@ -22,7 +22,7 @@ const Experience = () => {
       date: "May 2024 - Present",
       highlight: true,
       points: [
-        "US EV charging client: replaced a failing copy job with Redshift data sharing – found ~1 billion missing rows, proved the fix with an 86-test POC (cutover in 3–7 seconds with rollback), took partner data from 175 days stale to real time and avoided ~$13.8K/year of planned clusters.",
+        "US EV charging client: replaced a failing copy job with Redshift data sharing – found large data gaps, proved the fix with an 86-test POC (cutover in 3–7 seconds with rollback), took partner data from 175 days stale to real time and avoided ~$13.8K/year of planned clusters.",
         "US EV charging client: building an AI reporting assistant (POC) where Claude answers only through fixed read-only tools over Redshift, with data scope taken from the verified login token; 156 tests plus golden and prompt-injection evals.",
         "Leading phase 1 of trust accounting: versioned payout plans admins define themselves, so edits never rewrite past payouts – plus an agentic sidecar (POC) that maps a migrating client's historical payouts to plan proposals for admin approval.",
         "Own payments across Stripe and Ascent with zero duplicate charges through one gateway abstraction – idempotent transaction APIs, PaymentIntent state machines, signed webhooks and immutable audit trails.",
