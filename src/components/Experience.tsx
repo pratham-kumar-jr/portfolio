@@ -22,15 +22,17 @@ const Experience = () => {
       date: "May 2024 - Present",
       highlight: true,
       points: [
-        "Own payments across Stripe and Ascent through one gateway abstraction – idempotent transaction APIs, PaymentIntent state machines, signed webhooks and immutable audit trails – with zero duplicate charges.",
-        "Built deposit-now, balance-later split payments: manual-capture PaymentIntents, off-session card save, Stripe Invoicing with Smart Retries and 3DS re-engagement.",
-        "Led a Redshift data-sharing re-architecture for a large US EV charging client – found ~1 billion missing rows, proved the fix with an 86-test POC and took partner data from 175 days stale to real time.",
-        "Leading phase 1 of trust accounting: versioned, admin-configured payout plans where every booking keeps its plan version.",
-        "Building an AI reporting assistant (POC) that answers only through fixed read-only tools, with data scope taken from the verified login token; 156 tests plus prompt-injection evals.",
-        "Re-architected ingestion into a horizontally scalable Redis Streams system – tenant onboarding from 7 days to ~3 hours (56× faster).",
-        "Built observability (S3, Grafana/OpenSearch, alerting) that cut incident debug time from ~6 hours to 10–15 minutes.",
-        "Lead a team of 2–3 engineers and act as on-call lead for hard incidents.",
+        "US EV charging client: replaced a failing copy job with Redshift data sharing – found ~1 billion missing rows, proved the fix with an 86-test POC (cutover in 3–7 seconds with rollback), took partner data from 175 days stale to real time and avoided ~$13.8K/year of planned clusters.",
+        "US EV charging client: building an AI reporting assistant (POC) where Claude answers only through fixed read-only tools over Redshift, with data scope taken from the verified login token; 156 tests plus golden and prompt-injection evals.",
+        "Leading phase 1 of trust accounting: versioned payout plans admins define themselves, so edits never rewrite past payouts – plus an agentic sidecar (POC) that maps a migrating client's historical payouts to plan proposals for admin approval.",
+        "Own payments across Stripe and Ascent with zero duplicate charges through one gateway abstraction – idempotent transaction APIs, PaymentIntent state machines, signed webhooks and immutable audit trails.",
+        "Built deposit-now, balance-later payments: manual-capture PaymentIntents with off-session card save, Stripe Invoicing with Smart Retries, dunning and 3DS re-engagement, and ledger-based forfeited-deposit reconciliation across 2 checkout engines.",
+        "Cut tenant onboarding from 7 days to ~3 hours (56×) by re-architecting ingestion into a horizontally scalable Redis Streams system with circuit breakers, bulkheads and backoff isolating tenants.",
+        "Cut incident debug time from ~6 hours to 10–15 minutes (~95%) with end-to-end request and job tracing into S3, Grafana/OpenSearch dashboards and proactive alerting.",
+        "Removed a recurring Redis single point of failure, introduced Terraform across dev, stage and prod, built DynamoDB error tracking with automated retries, and eliminated double-bookings with optimistic concurrency control.",
+        "Lead a team of 2–3 engineers through code reviews, design docs and mentoring; on-call lead and go-to engineer for hard incidents and architecture calls.",
       ],
+
     },
     {
       company: "DevsLane",
@@ -39,10 +41,12 @@ const Experience = () => {
       date: "May 2023 - May 2024",
       points: [
         "Made critical APIs 2–3× faster at P95/P99 through flamegraph profiling, PostgreSQL query-plan tuning, indexing and tiered caching.",
-        "Shipped RAG search over property and reservation data with retrieval pipelines and embeddings.",
-        "Built a cross-service health checker that verifies booking state across payment, inventory and ledger.",
-        "Built a chunked-streaming financial reports pipeline (payouts, income, reconciliation) with idempotent async jobs.",
+        "Shipped RAG retrieval pipelines and embedding workflows for natural-language search over property and reservation data.",
+        "Built a cross-service health checker that verifies booking-state integrity across payment, inventory, ledger and partner systems.",
+        "Built a financial reports pipeline (payouts, income, reconciliation, settlement) with chunked-streaming async jobs and idempotent orchestration – large reports without OOM or partial-failure rework.",
+        "Built CI/CD pipelines with linting, unit and integration tests and staged rollout gates, replacing manual deploys with one-click, peer-reviewed releases.",
       ],
+
     },
     {
       company: "DevsLane",
@@ -50,9 +54,11 @@ const Experience = () => {
       title: "Software Engineer Intern",
       date: "May 2021 - May 2023",
       points: [
-        "Designed REST API contracts across booking, inventory and guest-management modules with OpenAPI documentation.",
-        "Built API connectors for Airbnb, VRBO and MyBookingPal – auth, webhook handling, retries with backoff and error normalization.",
+        "Designed REST API contracts for booking, inventory and guest-management modules with schemas, error semantics, versioning and OpenAPI docs.",
+        "Owned PostgreSQL schema and migration design for new modules – relations, indexing, constraints and zero-downtime migrations in a multi-tenant system.",
+        "Built connectors for 3 booking channels (Airbnb, VRBO, MyBookingPal) with auth, webhook handling, retries with backoff and error normalization.",
       ],
+
     },
   ];
 
