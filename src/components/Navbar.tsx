@@ -121,7 +121,7 @@ const Navbar = () => {
           </div>
           <div className="flex justify-center gap-5 mt-8">
             <a
-              href={`${import.meta.env.BASE_URL}Pratham_Kumar_Resume.pdf`}
+              href="https://github.com/pratham-kumar-jr"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate hover:text-accent transition-colors"

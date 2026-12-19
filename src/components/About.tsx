@@ -101,7 +101,6 @@ const About = () => {
             <div className="relative rounded-md overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-t from-accent/30 to-primary/10 group-hover:opacity-75 transition-opacity duration-300 z-10"></div>
               <div className="w-full md:h-[40rem] h-[24rem] bg-gray-300">
-                {/* This is where a profile photo would go */}
                 <img
                   src="/portfolio/profile.jpg"
                   className="flex items-center justify-center glass-card text-slate-light h-full w-full"
